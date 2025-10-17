@@ -1,0 +1,1 @@
+LinkedIn Job Scraper - A Python script that extracts job details from LinkedIn job postings using a provided URL. Retrieves job title, description, company, location, and other key information.
