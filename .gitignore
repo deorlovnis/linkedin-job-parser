@@ -1,2 +1,5 @@
 .cursor
 linkedin_job_scraper/
+.env
+**__pycache__**
+job_parser.db
